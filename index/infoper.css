@@ -1,0 +1,47 @@
+h2{
+    color: bisque;
+}
+strong{
+    color: rgb(223, 217, 210);
+}
+body{
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    
+}
+.ab{
+    display: flex;
+}
+img{
+    height: 200px;
+    width: 200px;
+    margin-left: 20px;
+}
+li{
+    line-height: 1.8;
+}
+.centre{
+    display: flex;
+}
+
+.im{
+    margin-left: 500px;
+}
+.im2{
+    margin-left: 500px;
+}
+.flex{
+    display: flex;
+}
+h3{
+    color: antiquewhite;
+    font-weight: bold;
+    font-size: 32px;
+    font-style: italic;
+}
+.az{
+    display: flex;
+    margin-left: 200px;
+    
+}
